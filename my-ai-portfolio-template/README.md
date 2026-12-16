@@ -1,16 +1,23 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Monish K
 **Course:** Generative AI 
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am Monish K, a BTech BIOTECHNOLOGY student learning AI for 
+enhance my skill and this repository contains my AI learning
+activities, coding experiments, productivity tasks, and
+individual AI mini-project.
+
 
 ## Skills I learned
-- 
-- 
-
+- Python
+- AI Tools (ChatGPT, Gemini)
+- Prompt Engineering
+- Problem Solving
+- Git and GitHub
+  
 ## My work
 | Day | Folder | What is inside |
 |-----|--------|----------------|
